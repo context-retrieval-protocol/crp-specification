@@ -1,0 +1,14 @@
+# Changelog
+
+Every released version of the specification has an explicit version number and an entry in this folder listing its normative changes.
+
+## Versioning
+
+- Released versions are tagged in this repository and published as GitHub releases, so every released version stays accessible.
+- Each entry lists normative additions, changes, deprecations and removals separately from editorial changes.
+
+## Deprecation
+
+A feature is marked as deprecated in a released version, and in that version's changelog entry, before it is removed. Removal happens only in a later major version.
+
+No versions have been released yet.
