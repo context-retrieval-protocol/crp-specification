@@ -1,7 +1,11 @@
 # Specification
 
-This folder holds the normative specification text.
+| Document | Version | Date | Status |
+|---|---|---|---|
+| [context-retrieval-protocol.md](context-retrieval-protocol.md) | Working Draft 0.1 | 21 December 2026 | Working draft, open for review |
 
-No normative requirements have been published yet. Requirements are added here only after they have been proposed, reviewed and accepted (see [CONTRIBUTING.md](../CONTRIBUTING.md)).
+A working draft is published for review and discussion. It is not a released version: its requirements may still change, and its open design questions are listed in section 21. A version becomes normative only when it is released, as described in the [changelog](../changelog/).
+
+Comment on the draft through issues, Discussions or pull requests (see [CONTRIBUTING.md](../CONTRIBUTING.md)).
 
 Licensed under [CC BY 4.0](../LICENSE-CC-BY-4.0).

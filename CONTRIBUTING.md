@@ -7,14 +7,14 @@ Thank you for your interest. Contributions are welcome from industry organizatio
 - **Discuss first.** Open a [discussion](../../discussions) or an issue to raise questions and ideas.
 - **Propose.** Substantive changes start as a proposal in [`proposals/`](proposals/), submitted as a pull request. A proposal is not normative.
 - **Decide.** Accepted architectural and specification decisions are recorded in [`decisions/`](decisions/).
-- **Specify.** Only reviewed and accepted requirements are added to [`specification/`](specification/).
+- **Specify.** The working draft in [`specification/`](specification/) is revised through pull requests and stays open for review until a version is released.
 - **Record.** Every change to normative text is listed in [`changelog/`](changelog/).
 
 All changes reach `main` through pull requests.
 
 ## Normative requirements and proposals
 
-Normative requirements appear only in `specification/` and in released versions. Proposals, discussions, examples and decision records are not normative.
+Only released versions of the specification are normative. A working draft in `specification/` shows the requirements under review, which may still change. Proposals, discussions, examples and decision records are not normative.
 
 ## Licensing of contributions
 
