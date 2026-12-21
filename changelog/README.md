@@ -11,4 +11,10 @@ Every released version of the specification has an explicit version number and a
 
 A feature is marked as deprecated in a released version, and in that version's changelog entry, before it is removed. Removal happens only in a later major version.
 
+## Working drafts
+
+| Working draft | Date | Notes |
+|---|---|---|
+| 0.1 | 21 December 2026 | First published working draft. |
+
 No versions have been released yet.
