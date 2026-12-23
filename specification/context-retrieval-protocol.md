@@ -1333,7 +1333,7 @@ Each schema has a stable `$id`. Implementations MUST apply the interaction and c
 
 ### Context Authority Reference
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/ca-reference.schema.json`](../schemas/ca-reference.schema.json) · Example: [`examples/ca-reference.example.json`](../examples/ca-reference.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/ca-reference.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/ca-reference.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/ca-reference.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/ca-reference.example.json)
 
 ```json
 {
@@ -1364,7 +1364,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/ca-reference.sc
 
 ### Context Object Common Definitions
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/context-object.schema.json`](../schemas/context-object.schema.json) · Example: [`examples/context-object.example.json`](../examples/context-object.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/context-object.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/context-object.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/context-object.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/context-object.example.json)
 
 ```json
 {
@@ -1619,7 +1619,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/context-object.
 
 ### Context Resource
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/context-resource.schema.json`](../schemas/context-resource.schema.json) · Example: [`examples/context-resource.example.json`](../examples/context-resource.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/context-resource.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/context-resource.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/context-resource.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/context-resource.example.json)
 
 ```json
 {
@@ -1672,7 +1672,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/context-resourc
 
 ### Context Relationship
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/context-relationship.schema.json`](../schemas/context-relationship.schema.json) · Example: [`examples/context-relationship.example.json`](../examples/context-relationship.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/context-relationship.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/context-relationship.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/context-relationship.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/context-relationship.example.json)
 
 ```json
 {
@@ -1737,7 +1737,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/context-relatio
 
 ### Context Graph
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/context-graph.schema.json`](../schemas/context-graph.schema.json) · Example: [`examples/context-graph.example.json`](../examples/context-graph.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/context-graph.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/context-graph.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/context-graph.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/context-graph.example.json)
 
 ```json
 {
@@ -1805,7 +1805,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/context-graph.s
 
 ### Lens
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/lens.schema.json`](../schemas/lens.schema.json) · Example: [`examples/lens.example.json`](../examples/lens.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/lens.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/lens.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/lens.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/lens.example.json)
 
 ```json
 {
@@ -1859,7 +1859,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/lens.schema.jso
 
 ### Checklist
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/checklist.schema.json`](../schemas/checklist.schema.json) · Example: [`examples/checklist.example.json`](../examples/checklist.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/checklist.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/checklist.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/checklist.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/checklist.example.json)
 
 ```json
 {
@@ -1904,7 +1904,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/checklist.schem
 
 ### Control
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/control.schema.json`](../schemas/control.schema.json) · Example: [`examples/control.example.json`](../examples/control.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/control.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/control.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/control.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/control.example.json)
 
 ```json
 {
@@ -1960,7 +1960,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/control.schema.
 
 ### Lens Applicability
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/lens-applicability.schema.json`](../schemas/lens-applicability.schema.json) · Example: [`examples/lens-applicability.example.json`](../examples/lens-applicability.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/lens-applicability.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/lens-applicability.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/lens-applicability.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/lens-applicability.example.json)
 
 ```json
 {
@@ -2052,7 +2052,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/lens-applicabil
 
 ### Control Evaluation
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/control-evaluation.schema.json`](../schemas/control-evaluation.schema.json) · Example: [`examples/control-evaluation.example.json`](../examples/control-evaluation.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/control-evaluation.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/control-evaluation.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/control-evaluation.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/control-evaluation.example.json)
 
 ```json
 {
@@ -2121,7 +2121,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/control-evaluat
 
 ### Resource Type Definition
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/resource-type-definition.schema.json`](../schemas/resource-type-definition.schema.json) · Example: [`examples/resource-type-definition.example.json`](../examples/resource-type-definition.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/resource-type-definition.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/resource-type-definition.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/resource-type-definition.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/resource-type-definition.example.json)
 
 ```json
 {
@@ -2285,7 +2285,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/resource-type-d
 
 ### Relationship Type Definition
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/relationship-type-definition.schema.json`](../schemas/relationship-type-definition.schema.json) · Example: [`examples/relationship-type-definition.example.json`](../examples/relationship-type-definition.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/relationship-type-definition.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/relationship-type-definition.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/relationship-type-definition.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/relationship-type-definition.example.json)
 
 ```json
 {
@@ -2413,7 +2413,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/relationship-ty
 
 ### Context Capability Definition
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/capability-definition.schema.json`](../schemas/capability-definition.schema.json) · Example: [`examples/capability-definition.example.json`](../examples/capability-definition.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/capability-definition.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/capability-definition.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/capability-definition.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/capability-definition.example.json)
 
 ```json
 {
@@ -2531,7 +2531,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/capability-defi
 
 ### Context Resolution Request
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/context-resolution-request.schema.json`](../schemas/context-resolution-request.schema.json) · Example: [`examples/context-resolution-request.example.json`](../examples/context-resolution-request.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/context-resolution-request.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/context-resolution-request.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/context-resolution-request.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/context-resolution-request.example.json)
 
 ```json
 {
@@ -2623,7 +2623,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/context-resolut
 
 ### Context Resolution Result
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/context-resolution-result.schema.json`](../schemas/context-resolution-result.schema.json) · Example: [`examples/context-resolution-result.example.json`](../examples/context-resolution-result.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/context-resolution-result.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/context-resolution-result.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/context-resolution-result.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/context-resolution-result.example.json)
 
 ```json
 {
@@ -2697,7 +2697,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/context-resolut
 
 ### Lens Discovery Request
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/lens-discovery-request.schema.json`](../schemas/lens-discovery-request.schema.json) · Example: [`examples/lens-discovery-request.example.json`](../examples/lens-discovery-request.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/lens-discovery-request.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/lens-discovery-request.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/lens-discovery-request.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/lens-discovery-request.example.json)
 
 ```json
 {
@@ -2738,7 +2738,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/lens-discovery-
 
 ### Lens Discovery Result
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/lens-discovery-result.schema.json`](../schemas/lens-discovery-result.schema.json) · Example: [`examples/lens-discovery-result.example.json`](../examples/lens-discovery-result.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/lens-discovery-result.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/lens-discovery-result.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/lens-discovery-result.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/lens-discovery-result.example.json)
 
 ```json
 {
@@ -2783,7 +2783,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/lens-discovery-
 
 ### Intent Evaluation Request
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/intent-evaluation-request.schema.json`](../schemas/intent-evaluation-request.schema.json) · Example: [`examples/intent-evaluation-request.example.json`](../examples/intent-evaluation-request.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/intent-evaluation-request.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/intent-evaluation-request.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/intent-evaluation-request.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/intent-evaluation-request.example.json)
 
 ```json
 {
@@ -2845,7 +2845,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/intent-evaluati
 
 ### Intent Evaluation Result
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/intent-evaluation-result.schema.json`](../schemas/intent-evaluation-result.schema.json) · Example: [`examples/intent-evaluation-result.example.json`](../examples/intent-evaluation-result.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/intent-evaluation-result.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/intent-evaluation-result.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/intent-evaluation-result.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/intent-evaluation-result.example.json)
 
 ```json
 {
@@ -2904,7 +2904,7 @@ The normative schema for the Context Authority Description is defined in section
 
 ### Context Intent Request
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/context-intent-request.schema.json`](../schemas/context-intent-request.schema.json) · Example: [`examples/context-intent-request.example.json`](../examples/context-intent-request.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/context-intent-request.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/context-intent-request.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/context-intent-request.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/context-intent-request.example.json)
 
 ```json
 {
@@ -2957,7 +2957,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/context-intent-
 
 #### Context Intent Result
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/context-intent-result.schema.json`](../schemas/context-intent-result.schema.json) · Example: [`examples/context-intent-result.example.json`](../examples/context-intent-result.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/context-intent-result.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/context-intent-result.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/context-intent-result.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/context-intent-result.example.json)
 
 ```json
 {
@@ -3023,7 +3023,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/context-intent-
 
 #### Context Graph Request
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/context-graph-request.schema.json`](../schemas/context-graph-request.schema.json) · Example: [`examples/context-graph-request.example.json`](../examples/context-graph-request.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/context-graph-request.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/context-graph-request.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/context-graph-request.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/context-graph-request.example.json)
 
 ```json
 {
@@ -3081,7 +3081,7 @@ Schema identifier: [`https://contextretrievalprotocol.io/schemas/context-graph-r
 
 #### Context Graph Result
 
-Schema identifier: [`https://contextretrievalprotocol.io/schemas/context-graph-result.schema.json`](../schemas/context-graph-result.schema.json) · Example: [`examples/context-graph-result.example.json`](../examples/context-graph-result.example.json)
+Schema identifier: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/context-graph-result.schema.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/schemas/context-graph-result.schema.json) · Example: [`https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/context-graph-result.example.json`](https://github.com/context-retrieval-protocol/crp-specification/blob/main/examples/context-graph-result.example.json)
 
 ```json
 {
