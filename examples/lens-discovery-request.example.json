@@ -1,0 +1,15 @@
+{
+  "targets": [
+    {
+      "id": "payments-service",
+      "uri": "https://example.com/crp/resources/payments-service",
+      "kind": "resource",
+      "authority": {
+        "authorityId": "urn:example:context-authority:enterprise-architecture"
+      }
+    }
+  ],
+  "graphUri": "https://example.com/crp/graphs/graph-payments-architecture",
+  "activity": "design-change",
+  "includeInherited": true
+}

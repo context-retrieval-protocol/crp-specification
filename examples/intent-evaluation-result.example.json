@@ -1,0 +1,38 @@
+{
+  "evaluations": [
+    {
+      "evaluationId": "eval-0001",
+      "control": "https://example.com/crp/controls/ctl-async-messaging",
+      "target": {
+        "id": "payments-service",
+        "uri": "https://example.com/crp/resources/payments-service",
+        "kind": "resource",
+        "authority": {
+          "authorityId": "urn:example:context-authority:enterprise-architecture"
+        }
+      },
+      "outcome": "violated",
+      "evidence": [
+        "https://example.com/changes/CHG-1187/design.md"
+      ],
+      "explanation": "The proposed design adds a synchronous call from the Payments Service to the Ledger Service.",
+      "limitations": [
+        "Evaluated against the submitted design only; the deployed configuration was not inspected."
+      ],
+      "evaluatedAt": "2026-12-23T15:02:00Z",
+      "evaluator": "urn:example:context-authority:enterprise-architecture",
+      "controlVersion": "1.0.0"
+    }
+  ],
+  "findings": [
+    "The proposed synchronous call conflicts with ADR-0042."
+  ],
+  "violations": [
+    "https://example.com/crp/controls/ctl-async-messaging"
+  ],
+  "unevaluatedControls": [],
+  "limitations": [
+    "Evaluated against the submitted design only; the deployed configuration was not inspected."
+  ],
+  "completedAt": "2026-12-23T15:02:30Z"
+}

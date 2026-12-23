@@ -1,0 +1,52 @@
+{
+  "capabilityId": "urn:crp:capability:context-resolution",
+  "uri": "https://example.com/crp/definitions/capabilities/context-resolution",
+  "name": "context.resolution",
+  "description": "Discover, retrieve and progressively resolve contextual information.",
+  "purpose": "Lets a consumer resolve the Context Resources and Context Relationships that bear on a query.",
+  "version": "0.7",
+  "lifecycleStatus": "active",
+  "inputs": {
+    "$ref": "https://contextretrievalprotocol.io/schemas/context-resolution-request.schema.json"
+  },
+  "outputs": {
+    "$ref": "https://contextretrievalprotocol.io/schemas/context-resolution-result.schema.json"
+  },
+  "preconditions": [
+    "The consumer is authenticated to the MCP endpoint."
+  ],
+  "constraints": [
+    "Results are limited to the authority’s declared scope."
+  ],
+  "applicableResourceTypes": [
+    "https://example.com/crp/definitions/resource-types/architecture-decision",
+    "https://example.com/crp/definitions/resource-types/application-service"
+  ],
+  "applicableRelationshipTypes": [
+    "https://example.com/crp/definitions/relationship-types/governs"
+  ],
+  "dependencies": [],
+  "mcpBinding": {
+    "kind": "tool",
+    "name": "context_resolve",
+    "inputSchemaUri": "https://contextretrievalprotocol.io/schemas/context-resolution-request.schema.json",
+    "outputSchemaUri": "https://contextretrievalprotocol.io/schemas/context-resolution-result.schema.json"
+  },
+  "authority": {
+    "authorityId": "urn:example:context-authority:enterprise-architecture",
+    "name": "Enterprise Architecture Authority",
+    "uri": "https://example.com/mcp"
+  },
+  "provenance": {
+    "assertedBy": {
+      "authorityId": "urn:example:context-authority:enterprise-architecture",
+      "name": "Enterprise Architecture Authority"
+    },
+    "sourceSystemOfRecord": "https://example.com/architecture-repository",
+    "sourceReferences": [
+      "https://example.com/architecture-repository/decisions/ADR-0042"
+    ],
+    "method": "published-from-system-of-record",
+    "recordedAt": "2026-12-20T10:00:00Z"
+  }
+}

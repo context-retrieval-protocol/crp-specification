@@ -1,0 +1,38 @@
+{
+  "$id": "https://contextretrievalprotocol.io/schemas/lens-discovery-result.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Lens Discovery Result",
+  "type": "object",
+  "required": [
+    "lenses",
+    "applicability"
+  ],
+  "properties": {
+    "lenses": {
+      "type": "array",
+      "items": {
+        "$ref": "lens.schema.json"
+      }
+    },
+    "applicability": {
+      "type": "array",
+      "items": {
+        "$ref": "lens-applicability.schema.json"
+      }
+    },
+    "partial": {
+      "type": "boolean",
+      "default": false
+    },
+    "continuationToken": {
+      "type": "string"
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

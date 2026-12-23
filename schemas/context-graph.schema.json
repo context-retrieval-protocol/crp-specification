@@ -1,0 +1,61 @@
+{
+  "$id": "https://contextretrievalprotocol.io/schemas/context-graph.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Context Graph",
+  "type": "object",
+  "required": [
+    "graphId",
+    "resources",
+    "relationships"
+  ],
+  "properties": {
+    "graphId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "uri": {
+      "type": "string",
+      "format": "uri"
+    },
+    "state": {
+      "enum": [
+        "authoritative",
+        "proposed",
+        "baseline",
+        "partial"
+      ]
+    },
+    "resources": {
+      "type": "array",
+      "items": {
+        "$ref": "context-resource.schema.json"
+      },
+      "uniqueItems": true
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "$ref": "context-relationship.schema.json"
+      },
+      "uniqueItems": true
+    },
+    "partial": {
+      "type": "boolean",
+      "default": false
+    },
+    "unresolvedReferences": {
+      "type": "array",
+      "items": {
+        "$ref": "context-object.schema.json#/$defs/objectRef"
+      }
+    },
+    "aggregateWeight": {
+      "$ref": "context-object.schema.json#/$defs/weight"
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,67 @@
+{
+  "$id": "https://contextretrievalprotocol.io/schemas/context-resolution-result.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Context Resolution Result",
+  "type": "object",
+  "required": [
+    "authority",
+    "resources",
+    "relationships",
+    "partial"
+  ],
+  "properties": {
+    "authority": {
+      "$ref": "context-object.schema.json#/$defs/authorityRef"
+    },
+    "graph": {
+      "$ref": "context-graph.schema.json"
+    },
+    "resources": {
+      "type": "array",
+      "items": {
+        "$ref": "context-resource.schema.json"
+      }
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "$ref": "context-relationship.schema.json"
+      }
+    },
+    "partial": {
+      "type": "boolean"
+    },
+    "continuationToken": {
+      "type": "string"
+    },
+    "unresolvedReferences": {
+      "type": "array",
+      "items": {
+        "$ref": "context-object.schema.json#/$defs/objectRef"
+      }
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "conflicts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "readAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": true
+}

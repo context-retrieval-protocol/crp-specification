@@ -1,0 +1,31 @@
+{
+  "query": "Which architecture decisions govern the Payments Service?",
+  "scope": [
+    {
+      "id": "payments-service",
+      "uri": "https://example.com/crp/resources/payments-service",
+      "kind": "resource",
+      "authority": {
+        "authorityId": "urn:example:context-authority:enterprise-architecture"
+      }
+    }
+  ],
+  "authorityIds": [
+    "urn:example:context-authority:enterprise-architecture"
+  ],
+  "relationshipTraversal": {
+    "enabled": true,
+    "relationshipTypes": [
+      "https://example.com/crp/definitions/relationship-types/governs"
+    ],
+    "maxDepth": 2,
+    "direction": "inbound"
+  },
+  "limit": 25,
+  "include": [
+    "resources",
+    "relationships",
+    "provenance",
+    "weight"
+  ]
+}

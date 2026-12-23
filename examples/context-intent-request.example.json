@@ -1,0 +1,38 @@
+{
+  "interactionMode": "intent",
+  "intent": {
+    "summary": "Add a synchronous fraud check from the Payments Service to the Ledger Service.",
+    "changeIntentionUri": "https://example.com/changes/CHG-1187"
+  },
+  "scope": {
+    "resources": [
+      {
+        "id": "payments-service",
+        "uri": "https://example.com/crp/resources/payments-service",
+        "kind": "resource",
+        "authority": {
+          "authorityId": "urn:example:context-authority:enterprise-architecture"
+        }
+      }
+    ]
+  },
+  "constraints": [
+    {
+      "description": "The change must ship before the end of the quarter."
+    }
+  ],
+  "contextReferences": [
+    {
+      "id": "adr-0042",
+      "uri": "https://example.com/crp/resources/adr-0042",
+      "kind": "resource",
+      "authority": {
+        "authorityId": "urn:example:context-authority:enterprise-architecture"
+      }
+    }
+  ],
+  "requestedEvaluations": true,
+  "metadata": {
+    "requestedBy": "payments-team"
+  }
+}

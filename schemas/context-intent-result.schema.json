@@ -1,0 +1,59 @@
+{
+  "$id": "https://contextretrievalprotocol.io/schemas/context-intent-result.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Context Intent Result",
+  "type": "object",
+  "required": [
+    "interactionMode",
+    "status",
+    "authority"
+  ],
+  "properties": {
+    "interactionMode": {
+      "const": "intent"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "resolved",
+        "evaluated",
+        "requires-clarification",
+        "rejected",
+        "partially-processed"
+      ]
+    },
+    "authority": {
+      "$ref": "ca-reference.schema.json"
+    },
+    "resolvedContext": {
+      "type": "object"
+    },
+    "evaluations": {
+      "type": "array",
+      "items": {
+        "$ref": "control-evaluation.schema.json"
+      }
+    },
+    "projectedContext": {
+      "type": "object",
+      "description": "Optional hypothetical contextual projection used to explain implications of the Change Intention. It is not an authoritative state and does not modify underlying source records."
+    },
+    "clarifications": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "completedAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,34 @@
+{
+  "$id": "https://contextretrievalprotocol.io/schemas/context-graph-result.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Context Graph Result",
+  "type": "object",
+  "required": [
+    "authority",
+    "graph"
+  ],
+  "properties": {
+    "authority": {
+      "$ref": "ca-reference.schema.json"
+    },
+    "graph": {
+      "$ref": "context-graph.schema.json"
+    },
+    "completeness": {
+      "type": "object"
+    },
+    "traversal": {
+      "type": "object"
+    },
+    "truncation": {
+      "type": "object"
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,34 @@
+{
+  "associationId": "app-lns-payments-architecture-payments-service",
+  "lens": {
+    "lensId": "lns-payments-architecture",
+    "uri": "https://example.com/crp/lenses/lns-payments-architecture"
+  },
+  "target": {
+    "id": "payments-service",
+    "uri": "https://example.com/crp/resources/payments-service",
+    "kind": "resource",
+    "authority": {
+      "authorityId": "urn:example:context-authority:enterprise-architecture"
+    }
+  },
+  "mode": "inherited",
+  "activity": "design-change",
+  "basis": "The lens applies to every resource governed by ADR-0042.",
+  "inheritancePath": [
+    {
+      "id": "adr-0042",
+      "uri": "https://example.com/crp/resources/adr-0042",
+      "kind": "resource",
+      "authority": {
+        "authorityId": "urn:example:context-authority:enterprise-architecture"
+      }
+    }
+  ],
+  "validity": {
+    "state": "valid",
+    "basis": "Approved by the Architecture Review Board.",
+    "assessedAt": "2026-12-20T10:00:00Z",
+    "validFrom": "2026-12-01T00:00:00Z"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$id": "https://contextretrievalprotocol.io/schemas/intent-evaluation-request.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Intent Evaluation Request",
+  "type": "object",
+  "required": [
+    "interactionMode",
+    "intentRef",
+    "scope"
+  ],
+  "properties": {
+    "interactionMode": {
+      "const": "intent"
+    },
+    "intentRef": {
+      "type": "string",
+      "format": "uri"
+    },
+    "scope": {
+      "oneOf": [
+        {
+          "$ref": "context-object.schema.json#/$defs/objectRef"
+        },
+        {
+          "$ref": "context-graph.schema.json"
+        }
+      ]
+    },
+    "lensRefs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "controlRefs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "activity": {
+      "type": "string"
+    },
+    "evidenceRefs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    }
+  },
+  "additionalProperties": true
+}

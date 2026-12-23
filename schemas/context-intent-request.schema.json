@@ -1,0 +1,46 @@
+{
+  "$id": "https://contextretrievalprotocol.io/schemas/context-intent-request.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Context Intent Request",
+  "type": "object",
+  "required": [
+    "interactionMode",
+    "intent"
+  ],
+  "properties": {
+    "interactionMode": {
+      "const": "intent"
+    },
+    "intent": {
+      "type": "object",
+      "description": "The intended outcome communicated to the Context Authority."
+    },
+    "scope": {
+      "type": "object",
+      "description": "Optional resource, relationship, graph or domain scope."
+    },
+    "constraints": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "baseline": {
+      "type": "object"
+    },
+    "contextReferences": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "requestedEvaluations": {
+      "type": "boolean",
+      "default": true
+    },
+    "metadata": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

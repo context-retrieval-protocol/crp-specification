@@ -1,0 +1,248 @@
+{
+  "$id": "https://contextretrievalprotocol.io/schemas/context-object.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "authorityRef": {
+      "type": "object",
+      "required": [
+        "authorityId"
+      ],
+      "properties": {
+        "authorityId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string"
+        },
+        "uri": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "additionalProperties": false
+    },
+    "typeRef": {
+      "type": "object",
+      "required": [
+        "typeId",
+        "uri"
+      ],
+      "properties": {
+        "typeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uri": {
+          "type": "string",
+          "format": "uri"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "assertedBy"
+      ],
+      "properties": {
+        "assertedBy": {
+          "$ref": "#/$defs/authorityRef"
+        },
+        "sourceSystemOfRecord": {
+          "type": "string",
+          "format": "uri"
+        },
+        "sourceReferences": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri"
+          },
+          "uniqueItems": true
+        },
+        "derivedFrom": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/objectRef"
+          },
+          "uniqueItems": true
+        },
+        "method": {
+          "type": "string"
+        },
+        "recordedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": true
+    },
+    "objectRef": {
+      "type": "object",
+      "required": [
+        "id",
+        "uri",
+        "kind",
+        "authority"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uri": {
+          "type": "string",
+          "format": "uri"
+        },
+        "kind": {
+          "enum": [
+            "resource",
+            "relationship"
+          ]
+        },
+        "authority": {
+          "$ref": "#/$defs/authorityRef"
+        }
+      },
+      "additionalProperties": false
+    },
+    "validity": {
+      "type": "object",
+      "properties": {
+        "state": {
+          "enum": [
+            "valid",
+            "invalid",
+            "unknown",
+            "disputed"
+          ]
+        },
+        "basis": {
+          "type": "string"
+        },
+        "assessedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "validFrom": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "validUntil": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": true
+    },
+    "temporalApplicability": {
+      "type": "object",
+      "properties": {
+        "validFrom": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "validUntil": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "conditions": {
+          "type": "string"
+        },
+        "timeZone": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "weight": {
+      "type": "object",
+      "required": [
+        "value",
+        "scheme"
+      ],
+      "properties": {
+        "value": {
+          "type": "number"
+        },
+        "scheme": {
+          "type": "string",
+          "format": "uri"
+        },
+        "schemeVersion": {
+          "type": "string"
+        },
+        "interpretation": {
+          "type": "string"
+        },
+        "basis": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "common": {
+      "type": "object",
+      "required": [
+        "id",
+        "uri",
+        "type",
+        "authority"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uri": {
+          "type": "string",
+          "format": "uri"
+        },
+        "type": {
+          "$ref": "#/$defs/typeRef"
+        },
+        "authority": {
+          "$ref": "#/$defs/authorityRef"
+        },
+        "name": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "provenance": {
+          "$ref": "#/$defs/provenance"
+        },
+        "validity": {
+          "$ref": "#/$defs/validity"
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "temporalApplicability": {
+          "$ref": "#/$defs/temporalApplicability"
+        },
+        "weight": {
+          "$ref": "#/$defs/weight"
+        },
+        "version": {
+          "type": "string"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}
