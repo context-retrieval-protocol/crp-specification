@@ -1,0 +1,51 @@
+{
+  "$id": "https://contextretrievalprotocol.io/schemas/context-graph-request.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Context Graph Request",
+  "type": "object",
+  "required": [
+    "scope"
+  ],
+  "properties": {
+    "scope": {
+      "type": "object"
+    },
+    "rootResources": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "depth": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "direction": {
+      "type": "string",
+      "enum": [
+        "outbound",
+        "inbound",
+        "both"
+      ]
+    },
+    "relationshipTypes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "resourceTypes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limits": {
+      "type": "object"
+    },
+    "includeProvenance": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": true
+}

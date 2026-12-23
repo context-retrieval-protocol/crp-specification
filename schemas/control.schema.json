@@ -1,0 +1,49 @@
+{
+  "$id": "https://contextretrievalprotocol.io/schemas/control.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Control",
+  "type": "object",
+  "required": [
+    "controlId",
+    "uri",
+    "prompt"
+  ],
+  "properties": {
+    "controlId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "uri": {
+      "type": "string",
+      "format": "uri"
+    },
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "prompt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "responseType": {
+      "type": "string",
+      "description": "Optional declared answer type, such as boolean, text, number or structured result."
+    },
+    "enforcement": {
+      "enum": [
+        "advisory",
+        "enforcement"
+      ]
+    },
+    "version": {
+      "type": "string"
+    },
+    "parameters": {
+      "type": "object",
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

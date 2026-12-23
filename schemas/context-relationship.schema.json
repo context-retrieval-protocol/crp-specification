@@ -1,0 +1,58 @@
+{
+  "$id": "https://contextretrievalprotocol.io/schemas/context-relationship.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Context Relationship",
+  "allOf": [
+    {
+      "$ref": "context-object.schema.json#/$defs/common"
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "participants"
+      ],
+      "properties": {
+        "kind": {
+          "const": "relationship"
+        },
+        "participants": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "context-object.schema.json#/$defs/objectRef"
+          },
+          "description": "Two or more participating Context Resources. Each participant reference MUST have kind=resource."
+        },
+        "direction": {
+          "enum": [
+            "directed",
+            "symmetric",
+            "type-defined"
+          ]
+        },
+        "roleBindings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "participant",
+              "role"
+            ],
+            "properties": {
+              "participant": {
+                "$ref": "context-object.schema.json#/$defs/objectRef"
+              },
+              "role": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  ]
+}

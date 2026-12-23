@@ -1,0 +1,121 @@
+{
+  "$id": "https://contextretrievalprotocol.io/schemas/relationship-type-definition.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Relationship Type Definition",
+  "type": "object",
+  "required": [
+    "typeId",
+    "uri",
+    "name",
+    "description",
+    "semantics",
+    "directionality",
+    "participants"
+  ],
+  "properties": {
+    "typeId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "uri": {
+      "type": "string",
+      "format": "uri"
+    },
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "semantics": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string"
+    },
+    "lifecycleStatus": {
+      "type": "string"
+    },
+    "directionality": {
+      "enum": [
+        "directed",
+        "symmetric",
+        "n-ary-role-defined"
+      ]
+    },
+    "inverseType": {
+      "type": "string",
+      "format": "uri"
+    },
+    "participants": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "role"
+        ],
+        "properties": {
+          "role": {
+            "type": "string"
+          },
+          "resourceType": {
+            "type": "string",
+            "format": "uri"
+          },
+          "minimum": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "maximum": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "properties": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "semantics"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "semantics": {
+            "type": "string"
+          },
+          "valueSchema": {
+            "type": "object"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "constraints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "authority": {
+      "$ref": "context-object.schema.json#/$defs/authorityRef"
+    },
+    "provenance": {
+      "$ref": "context-object.schema.json#/$defs/provenance"
+    },
+    "validity": {
+      "$ref": "context-object.schema.json#/$defs/validity"
+    }
+  },
+  "additionalProperties": true
+}

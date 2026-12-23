@@ -1,0 +1,85 @@
+{
+  "$id": "https://contextretrievalprotocol.io/schemas/lens-applicability.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Lens Applicability",
+  "type": "object",
+  "required": [
+    "associationId",
+    "lens",
+    "target",
+    "mode"
+  ],
+  "properties": {
+    "associationId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lens": {
+      "type": "object",
+      "required": [
+        "lensId",
+        "uri"
+      ],
+      "properties": {
+        "lensId": {
+          "type": "string"
+        },
+        "uri": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "additionalProperties": false
+    },
+    "target": {
+      "$ref": "context-object.schema.json#/$defs/objectRef"
+    },
+    "mode": {
+      "enum": [
+        "direct",
+        "inherited"
+      ]
+    },
+    "activity": {
+      "type": "string"
+    },
+    "basis": {
+      "type": "string"
+    },
+    "inheritancePath": {
+      "type": "array",
+      "items": {
+        "$ref": "context-object.schema.json#/$defs/objectRef"
+      }
+    },
+    "validity": {
+      "$ref": "context-object.schema.json#/$defs/validity"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "inherited"
+          }
+        },
+        "required": [
+          "mode"
+        ]
+      },
+      "then": {
+        "required": [
+          "inheritancePath",
+          "basis"
+        ],
+        "properties": {
+          "inheritancePath": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ],
+  "additionalProperties": true
+}

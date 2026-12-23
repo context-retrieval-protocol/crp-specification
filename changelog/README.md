@@ -16,5 +16,6 @@ A feature is marked as deprecated in a released version, and in that version's c
 | Working draft | Date | Notes |
 |---|---|---|
 | 0.1 | 21 December 2026 | First published working draft. |
+| 0.7 | 23 December 2026 | Adds the normative JSON schemas (Appendix A), published as files in `schemas/` with examples in `examples/`. The Context Authority Description schema is defined by the CAR specification. |
 
 No versions have been released yet.

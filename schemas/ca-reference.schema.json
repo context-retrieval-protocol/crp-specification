@@ -1,0 +1,24 @@
+{
+  "$id": "https://contextretrievalprotocol.io/schemas/ca-reference.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Context Authority Reference",
+  "type": "object",
+  "required": [
+    "authorityId"
+  ],
+  "properties": {
+    "authorityId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "uri": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "additionalProperties": false
+}

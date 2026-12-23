@@ -1,0 +1,85 @@
+{
+  "$id": "https://contextretrievalprotocol.io/schemas/context-resolution-request.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Context Resolution Request",
+  "type": "object",
+  "required": [
+    "query"
+  ],
+  "properties": {
+    "query": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope": {
+      "type": "array",
+      "items": {
+        "$ref": "context-object.schema.json#/$defs/objectRef"
+      },
+      "uniqueItems": true
+    },
+    "authorityIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "relationshipTraversal": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        },
+        "relationshipTypes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "maxDepth": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "direction": {
+          "enum": [
+            "outbound",
+            "inbound",
+            "both",
+            "type-defined"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "contextRefs": {
+      "type": "array",
+      "items": {
+        "$ref": "context-object.schema.json#/$defs/objectRef"
+      }
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "continuationToken": {
+      "type": "string"
+    },
+    "include": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "resources",
+          "relationships",
+          "type-definitions",
+          "provenance",
+          "weight"
+        ]
+      },
+      "uniqueItems": true
+    }
+  },
+  "additionalProperties": true
+}

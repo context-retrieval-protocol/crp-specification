@@ -1,0 +1,10 @@
+{
+  "controlId": "ctl-async-messaging",
+  "uri": "https://example.com/crp/controls/ctl-async-messaging",
+  "name": "Asynchronous messaging",
+  "description": "Checks that payment services do not call each other synchronously.",
+  "prompt": "Does the change keep communication between payment services on the enterprise message bus?",
+  "responseType": "boolean",
+  "enforcement": "enforcement",
+  "version": "1.0.0"
+}

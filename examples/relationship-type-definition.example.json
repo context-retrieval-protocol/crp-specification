@@ -1,0 +1,61 @@
+{
+  "typeId": "urn:example:relationship-type:governs",
+  "uri": "https://example.com/crp/definitions/relationship-types/governs",
+  "name": "Governs",
+  "description": "A decision governs the design of a resource.",
+  "semantics": "The source decision constrains how the target resource may be designed and changed.",
+  "version": "1.0.0",
+  "lifecycleStatus": "active",
+  "directionality": "directed",
+  "inverseType": "https://example.com/crp/definitions/relationship-types/governed-by",
+  "participants": [
+    {
+      "role": "governing-decision",
+      "resourceType": "https://example.com/crp/definitions/resource-types/architecture-decision",
+      "minimum": 1,
+      "maximum": 1
+    },
+    {
+      "role": "governed-resource",
+      "resourceType": "https://example.com/crp/definitions/resource-types/application-service",
+      "minimum": 1,
+      "maximum": null
+    }
+  ],
+  "properties": [
+    {
+      "name": "since",
+      "semantics": "Date from which the decision governs the resource.",
+      "valueSchema": {
+        "type": "string",
+        "format": "date"
+      }
+    }
+  ],
+  "constraints": [
+    "The governing decision MUST be in the approved state."
+  ],
+  "authority": {
+    "authorityId": "urn:example:context-authority:enterprise-architecture",
+    "name": "Enterprise Architecture Authority",
+    "uri": "https://example.com/mcp"
+  },
+  "provenance": {
+    "assertedBy": {
+      "authorityId": "urn:example:context-authority:enterprise-architecture",
+      "name": "Enterprise Architecture Authority"
+    },
+    "sourceSystemOfRecord": "https://example.com/architecture-repository",
+    "sourceReferences": [
+      "https://example.com/architecture-repository/decisions/ADR-0042"
+    ],
+    "method": "published-from-system-of-record",
+    "recordedAt": "2026-12-20T10:00:00Z"
+  },
+  "validity": {
+    "state": "valid",
+    "basis": "Approved by the Architecture Review Board.",
+    "assessedAt": "2026-12-20T10:00:00Z",
+    "validFrom": "2026-12-01T00:00:00Z"
+  }
+}

@@ -2,7 +2,7 @@
 
 The Context Retrieval Protocol (CRP) is an open specification for contextual discovery and retrieval between AI agents and Context Authorities.
 
-> **Status:** Working draft. [Working Draft 0.1](specification/context-retrieval-protocol.md) (21 December 2026) is published for review. It is not a released version: its requirements may still change, and its open design questions are listed in section 21.
+> **Status:** Working draft. [Working Draft 0.7](specification/context-retrieval-protocol.md) (23 December 2026) is published for review. It is not a released version: its requirements may still change, and its open design questions are listed in section 21.
 
 ## Purpose and objectives
 

@@ -1,0 +1,62 @@
+{
+  "$id": "https://contextretrievalprotocol.io/schemas/control-evaluation.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Control Evaluation",
+  "type": "object",
+  "required": [
+    "evaluationId",
+    "control",
+    "target",
+    "outcome",
+    "evaluatedAt"
+  ],
+  "properties": {
+    "evaluationId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "control": {
+      "type": "string",
+      "format": "uri"
+    },
+    "target": {
+      "$ref": "context-object.schema.json#/$defs/objectRef"
+    },
+    "outcome": {
+      "enum": [
+        "satisfied",
+        "violated",
+        "inconclusive",
+        "not-evaluated",
+        "not-applicable"
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "explanation": {
+      "type": "string"
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evaluatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "evaluator": {
+      "type": "string"
+    },
+    "controlVersion": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

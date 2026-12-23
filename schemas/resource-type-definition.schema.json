@@ -1,0 +1,157 @@
+{
+  "$id": "https://contextretrievalprotocol.io/schemas/resource-type-definition.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Resource Type Definition",
+  "type": "object",
+  "required": [
+    "typeId",
+    "uri",
+    "name",
+    "description",
+    "semantics",
+    "schema"
+  ],
+  "properties": {
+    "typeId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "uri": {
+      "type": "string",
+      "format": "uri"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string"
+    },
+    "semantics": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string"
+    },
+    "lifecycleStatus": {
+      "type": "string"
+    },
+    "representation": {
+      "type": "object",
+      "properties": {
+        "mediaType": {
+          "type": "string"
+        },
+        "format": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "schema": {
+      "type": "object",
+      "required": [
+        "language"
+      ],
+      "properties": {
+        "language": {
+          "type": "string"
+        },
+        "languageVersion": {
+          "type": "string"
+        },
+        "schemaUri": {
+          "type": "string",
+          "format": "uri"
+        },
+        "inlineSchema": {
+          "type": "object"
+        }
+      },
+      "oneOf": [
+        {
+          "required": [
+            "schemaUri"
+          ]
+        },
+        {
+          "required": [
+            "inlineSchema"
+          ]
+        }
+      ],
+      "additionalProperties": false
+    },
+    "properties": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "semantics"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "semantics": {
+            "type": "string"
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "valueSchema": {
+            "type": "object"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "constraints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "applicableRelationshipTypes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/definitionRef"
+      },
+      "uniqueItems": true
+    },
+    "authority": {
+      "$ref": "context-object.schema.json#/$defs/authorityRef"
+    },
+    "provenance": {
+      "$ref": "context-object.schema.json#/$defs/provenance"
+    },
+    "validity": {
+      "$ref": "context-object.schema.json#/$defs/validity"
+    }
+  },
+  "$defs": {
+    "definitionRef": {
+      "type": "object",
+      "required": [
+        "id",
+        "uri"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "uri": {
+          "type": "string",
+          "format": "uri"
+        },
+        "version": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": true
+}

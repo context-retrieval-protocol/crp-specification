@@ -1,0 +1,29 @@
+{
+  "scope": {
+    "domain": "urn:example:domain:enterprise-architecture"
+  },
+  "rootResources": [
+    {
+      "id": "payments-service",
+      "uri": "https://example.com/crp/resources/payments-service",
+      "kind": "resource",
+      "authority": {
+        "authorityId": "urn:example:context-authority:enterprise-architecture"
+      }
+    }
+  ],
+  "depth": 2,
+  "direction": "both",
+  "relationshipTypes": [
+    "https://example.com/crp/definitions/relationship-types/governs"
+  ],
+  "resourceTypes": [
+    "https://example.com/crp/definitions/resource-types/architecture-decision",
+    "https://example.com/crp/definitions/resource-types/application-service"
+  ],
+  "limits": {
+    "maxResources": 100,
+    "maxRelationships": 200
+  },
+  "includeProvenance": true
+}

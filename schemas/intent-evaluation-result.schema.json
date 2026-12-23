@@ -1,0 +1,48 @@
+{
+  "$id": "https://contextretrievalprotocol.io/schemas/intent-evaluation-result.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Intent Evaluation Result",
+  "type": "object",
+  "required": [
+    "evaluations",
+    "completedAt"
+  ],
+  "properties": {
+    "evaluations": {
+      "type": "array",
+      "items": {
+        "$ref": "control-evaluation.schema.json"
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "violations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "unevaluatedControls": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "completedAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": true
+}

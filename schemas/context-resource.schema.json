@@ -1,0 +1,46 @@
+{
+  "$id": "https://contextretrievalprotocol.io/schemas/context-resource.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Context Resource",
+  "allOf": [
+    {
+      "$ref": "context-object.schema.json#/$defs/common"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "resource"
+        },
+        "relationshipRefs": {
+          "type": "array",
+          "description": "Optional graph projection of relationships in which this resource participates. The relationship objects remain independent.",
+          "items": {
+            "$ref": "context-object.schema.json#/$defs/objectRef"
+          },
+          "uniqueItems": true
+        },
+        "representation": {
+          "type": "object",
+          "properties": {
+            "mediaType": {
+              "type": "string"
+            },
+            "schemaUri": {
+              "type": "string",
+              "format": "uri"
+            },
+            "contentUri": {
+              "type": "string",
+              "format": "uri"
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "kind"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "interactionMode": "intent",
+  "intentRef": "https://example.com/changes/CHG-1187",
+  "scope": {
+    "id": "payments-service",
+    "uri": "https://example.com/crp/resources/payments-service",
+    "kind": "resource",
+    "authority": {
+      "authorityId": "urn:example:context-authority:enterprise-architecture"
+    }
+  },
+  "lensRefs": [
+    "https://example.com/crp/lenses/lns-payments-architecture"
+  ],
+  "controlRefs": [
+    "https://example.com/crp/controls/ctl-async-messaging"
+  ],
+  "activity": "design-change",
+  "evidenceRefs": [
+    "https://example.com/changes/CHG-1187/design.md"
+  ]
+}

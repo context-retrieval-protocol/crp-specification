@@ -1,0 +1,111 @@
+{
+  "$id": "https://contextretrievalprotocol.io/schemas/capability-definition.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Context Capability Definition",
+  "type": "object",
+  "required": [
+    "capabilityId",
+    "uri",
+    "name",
+    "description",
+    "purpose",
+    "inputs",
+    "outputs"
+  ],
+  "properties": {
+    "capabilityId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "uri": {
+      "type": "string",
+      "format": "uri"
+    },
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "lifecycleStatus": {
+      "type": "string"
+    },
+    "inputs": {
+      "type": "object"
+    },
+    "outputs": {
+      "type": "object"
+    },
+    "preconditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "constraints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "applicableResourceTypes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "applicableRelationshipTypes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "mcpBinding": {
+      "type": "object",
+      "required": [
+        "kind",
+        "name"
+      ],
+      "properties": {
+        "kind": {
+          "const": "tool"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "inputSchemaUri": {
+          "type": "string",
+          "format": "uri"
+        },
+        "outputSchemaUri": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "additionalProperties": true
+    },
+    "authority": {
+      "$ref": "context-object.schema.json#/$defs/authorityRef"
+    },
+    "provenance": {
+      "$ref": "context-object.schema.json#/$defs/provenance"
+    }
+  },
+  "additionalProperties": true
+}
